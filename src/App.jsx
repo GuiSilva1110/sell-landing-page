@@ -13,7 +13,7 @@ import {
   Utensils,
 } from "lucide-react";
 
-const CHECKOUT_URL = "https://pay.kiwify.com.br/SEU-LINK-AQUI";
+const CHECKOUT_URL = "https://pay.kiwify.com.br/KjNX6kn";
 const APP_URL = "https://zhapeforge-ai.vercel.app";
 
 function goCheckout() {
